@@ -1,16 +1,13 @@
-## Hi there 👋
-
-<!--
-**ziane92hichem-png/ziane92hichem-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Ziane Mohamed Hichem 👋
+مطوّر جزائري وباني أدوات ويب عملية بالعربية — HiTech AI 🇩🇿
+Algerian developer building practical Arabic web tools.
+## 🚀 مشاريعي
+- 🎓 [بوابة الطالب التجريبية](https://webetu-hitech.vercel.app) — [الكود](https://github.com/ziane92hichem-png/webetu-hitech)
+- 🧮 [حاسبة معدل UFC](https://ufc-moyenne.vercel.app) — [الكود](https://github.com/ziane92hichem-png/ufc-moyenne)
+- 💰 [زيادات الأجور 2027](https://ziyadat.vercel.app) — [الكود](https://github.com/ziane92hichem-png/ziyadat-2027)
+- 📚 [تعلّم عن بُعد](https://elearning-dz.vercel.app) — [الكود](https://github.com/ziane92hichem-png/elearning-dz)
+- 🛠️ [أدوات الموظف](https://employee-tools-dz.vercel.app) — [الكود](https://github.com/ziane92hichem-png/employee-tools-dz)
+- 🛍️ [أسواق — منشئ المتاجر](https://aswaq-hitech.vercel.app) — [الكود](https://github.com/ziane92hichem-png/aswaq-hitech)
+- 🌸 [دار هشام للعطور](https://dar-hichem.vercel.app) — [الكود](https://github.com/ziane92hichem-png/dar-hichem)
+- 🇫🇷 [فرنسية 4 ابتدائي](https://sara-benomar.vercel.app) — [الكود](https://github.com/ziane92hichem-png/sara-benomar)
+إذا عجبك مشروع ونفّعك، نجمة ⭐ تشجعني نكمل.
