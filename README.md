@@ -1,4 +1,4 @@
-# Ziane Mohamed Hichem 👋
+#  Mohamed Hichem 👋
 مطوّر جزائري وباني أدوات ويب عملية بالعربية — HiTech AI 🇩🇿
 Algerian developer building practical Arabic web tools.
 ## 🚀 مشاريعي
